@@ -29,7 +29,7 @@ We build on a pragmatic, type-safe stack designed for long-term maintainability:
 
 * **Website:** [sparrowgroup.dev](https://sparrowgroup.dev)
 * **Business & Consulting Inquiries:** [contacto@sparrowgroup.dev](mailto:contacto@sparrowgroup.dev)
-* **Social:** [@sparrowgroup_do](https://instagram.com/sparrowgroup_do)
+* **Social:** [@sparrowgroup.do](https://instagram.com/sparrowgroup.do)
 
 ---
 
