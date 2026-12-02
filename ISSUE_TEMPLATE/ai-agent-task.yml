@@ -1,0 +1,34 @@
+name: AI Agent Task (Spec-Driven)
+description: Structured engineering task ready for execution by an AI agent (Jules / CLI)
+title: "[AGENT]: "
+labels: ["agent-task"]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Context & Architectural Scope
+      description: Reference the PRD, DDI, or affected vertical slice (e.g., apps/api/src/modules/inventory).
+      placeholder: "Implement FEFO lot expiration query in NestJS using Drizzle ORM..."
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Technical Constraints
+      description: Stack rules, schema boundaries, or forbidden patterns.
+      value: |
+        - Follow KISS and YAGNI principles.
+        - Store all timestamps in UTC-0 (timestamptz).
+        - Use Drizzle ORM and Zod validation; do not introduce new dependencies without approval.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: Measurable conditions required to consider this task done.
+      placeholder: |
+        - [ ] Unit/integration tests pass
+        - [ ] Strict TypeScript check passes with zero errors
+    validations:
+      required: true
