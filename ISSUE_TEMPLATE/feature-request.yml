@@ -1,0 +1,29 @@
+name: Feature Request
+description: Propose a new feature or business requirement
+title: "[FEAT]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Business Problem / User Story
+      description: What problem does this solve and for which user role?
+      placeholder: "As a pharmacy cashier, I need..."
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution & Spec Reference
+      description: Outline expected behavior or link to the DDI/PRD section.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      placeholder: |
+        - [ ] Criteria 1
+        - [ ] Criteria 2
+    validations:
+      required: true
